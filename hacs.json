@@ -1,0 +1,6 @@
+{
+  "name": "HA Power Flow Card",
+  "render_readme": true,
+  "content_in_root": false,
+  "filename": "ha-power-flow-card.js"
+}
